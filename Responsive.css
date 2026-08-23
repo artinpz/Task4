@@ -1,0 +1,119 @@
+
+
+@media (max-width:426px) {
+
+    .menu{
+        display: none;
+    }
+
+    .right-box .button{
+        display: none;
+    }
+
+    .burger-menu{
+        display: block;
+        position: relative;
+        left: -10px;
+    }
+
+    .burger-menu img{
+        width: 130px;
+        width: 130px;
+    }
+    
+    .navbar{
+        width: 100%;
+        height: 80px;
+    }
+
+    .logo{
+        position: absolute;
+        left: 160px;
+    }
+
+    .right-box{
+        position: absolute;
+        right: -115px;
+    }
+
+    .main-box{
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .main-image{
+        max-width: 90%;
+        height: auto;
+    }
+
+    .main-image img{
+        max-width: 500px;
+        padding: 0 20px;
+    }
+
+    .title{
+        background-color: #fff;
+        width: 100%;
+        height: auto;
+        position: relative;
+        left: -25px;
+        gap: 10px;
+    }
+
+    .title h1{
+        font-size: 40px;
+        line-height: 50px;
+    }
+
+    .title p{
+        max-width: 400px;
+        font-size: 20px;
+    }
+
+    .list{
+        left: 25px;
+        
+    }
+
+    .bottom-box{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin: 50px 18px;
+    }
+
+    .items{
+        width: 500px;
+        height: auto;
+    }
+
+    .item{
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        align-items: center;
+        background-color: #f4f1ea;
+        padding: 16px 10px;
+        border-radius: 20px;
+        box-shadow: 10px 10px 15px rgba(0, 0, 0, .2);
+    }
+
+    .item .item-img img{
+        width: 70px;
+        height: 70px;
+    }
+
+    .item .item-text p{
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .item .item-text span{
+        font-size: 16px;
+    }
+
+}
